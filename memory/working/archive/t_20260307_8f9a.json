@@ -1,0 +1,89 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T02:01:48.355350",
+  "task": {
+    "task_id": "t_20260307_8f9a",
+    "parent_task_id": null,
+    "task_type": "information",
+    "scenario": "information_general",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "conversation"
+    ],
+    "candidate_subtasks": [
+      "execute_primary_action"
+    ],
+    "uncertainty_level": 0.6,
+    "priority": "P2",
+    "tags": [
+      "information_general",
+      "information"
+    ],
+    "created_at": "2026-03-07T02:01:48.354734",
+    "raw_message": "information_general"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_e21d",
+        "task_type": "information",
+        "outcome": "failed",
+        "tags": [
+          "information_general",
+          "information"
+        ]
+      },
+      {
+        "task_id": "t_20260307_e21d",
+        "task_type": "information",
+        "outcome": "failed",
+        "tags": []
+      },
+      {
+        "task_id": "t_20260307_4429",
+        "task_type": "information",
+        "outcome": "success",
+        "tags": [
+          "information_general",
+          "information"
+        ]
+      },
+      {
+        "task_id": "t_20260307_4429",
+        "task_type": "information",
+        "outcome": "success",
+        "tags": []
+      },
+      {
+        "task_id": "t_20260307_0d99",
+        "task_type": "information",
+        "outcome": "success",
+        "tags": [
+          "information_general",
+          "information"
+        ]
+      }
+    ],
+    "total_found": 16
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

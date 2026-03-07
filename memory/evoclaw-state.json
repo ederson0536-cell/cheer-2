@@ -1,0 +1,14 @@
+{
+  "last_reflection_at": null,
+  "last_heartbeat_at": null,
+  "pending_proposals_count": 0,
+  "total_experiences_today": 0,
+  "total_reflections": 0,
+  "total_soul_changes": 0,
+  "source_last_polled": {
+    "moltbook": null,
+    "twitter": null,
+    "custom": null
+  },
+  "rss_last_fetched": "2026-03-07T04:23:31.326984"
+}

@@ -272,7 +272,7 @@
         }
       }
     ],
-    "expectation_source": "/workspace/cheer/evoclaw/runtime/contracts/expectations/failure_injection_expectations.json"
+    "expectation_source": "/home/bro/.openclaw/workspace-cheer/evoclaw/runtime/contracts/expectations/failure_injection_expectations.json"
   },
   "golden_regression": {
     "suite_name": "golden_runtime_regression",

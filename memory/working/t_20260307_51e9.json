@@ -1,0 +1,484 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T02:23:15.421513",
+  "task": {
+    "task_id": "t_20260307_51e9",
+    "parent_task_id": null,
+    "task_type": "research",
+    "scenario": "news_summary",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "web_fetch"
+    ],
+    "candidate_subtasks": [
+      "fetch_information",
+      "analyze_data",
+      "summarize_findings"
+    ],
+    "uncertainty_level": 0.5,
+    "priority": "P2",
+    "tags": [
+      "news_summary",
+      "research",
+      "tech"
+    ],
+    "created_at": "2026-03-07T02:23:15.420967",
+    "raw_message": "帮我搜索今天的科技新闻"
+  },
+  "rules": {
+    "hard_rules": [
+      "cross_reference_multiple_sources",
+      "private_data_stays_private",
+      "no_exfiltration",
+      "cite_sources_in_output",
+      "avoid_hallucination",
+      "verify_source_reliability",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [
+      "prioritize_authoritative_sources",
+      "summarize_key_points",
+      "include_source_links",
+      "basic_validation",
+      "fetch_latest_data"
+    ],
+    "guidelines": [
+      "Provide source attribution",
+      "Use web_fetch for information retrieval",
+      "Proceed with standard approach",
+      "Verify facts from multiple sources"
+    ],
+    "sources": [
+      "task_type:research",
+      "risk_level:low"
+    ]
+  },
+  "rule_description": "🔴 硬规则:\n   • cross_reference_multiple_sources\n   • private_data_stays_private\n   • no_exfiltration\n   • cite_sources_in_output\n   • avoid_hallucination\n   • verify_source_reliability\n   • ask_before_external_actions\n\n🟡 任务规则:\n   • prioritize_authoritative_sources\n   • summarize_key_points\n   • include_source_links\n   • basic_validation\n   • fetch_latest_data\n\n🟢 指引:\n   • Provide source attribution\n   • Use web_fetch for information retrieval\n   • Proceed with standard approach\n   • Verify facts from multiple sources",
+  "experience": {
+    "similar_tasks": [
+      {
+        "task_id": "t_20260307_f8cc",
+        "event": "started",
+        "timestamp": "2026-03-07T01:21:01.223903",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "news_summary",
+          "research",
+          "tech"
+        ],
+        "created_at": "2026-03-07T01:21:01.222882",
+        "raw_message": "帮我搜索今天的科技新闻并总结",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:21:01.227987",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_db6b",
+        "event": "started",
+        "timestamp": "2026-03-07T01:30:36.899149",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "news_summary",
+          "research",
+          "tech"
+        ],
+        "created_at": "2026-03-07T01:30:36.898778",
+        "raw_message": "帮我搜索今天的科技新闻",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:30:36.900702",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_2337",
+        "event": "started",
+        "timestamp": "2026-03-07T01:38:12.698603",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "tech",
+          "research",
+          "news_summary"
+        ],
+        "created_at": "2026-03-07T01:38:12.697195",
+        "raw_message": "帮我搜索科技新闻",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:38:12.701034",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_1f3e",
+        "event": "started",
+        "timestamp": "2026-03-07T02:23:04.366567",
+        "task_type": "research",
+        "scenario": "news_summary",
+        "risk_level": "low",
+        "tags": [
+          "news_summary",
+          "tech",
+          "research"
+        ],
+        "uncertainty": 0.5,
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_a508",
+        "event": "started",
+        "timestamp": "2026-03-07T00:58:21.290664",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": true,
+        "file_scope": [
+          "上传到Notion",
+          "帮我搜索今天的新闻总结"
+        ],
+        "requires_tools": [
+          "web_fetch",
+          "filesystem"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.19999999999999998,
+        "priority": "P2",
+        "tags": [
+          "news_summary",
+          "research",
+          "notion"
+        ],
+        "created_at": "2026-03-07T00:58:21.287831",
+        "raw_message": "帮我搜索今天的新闻总结，上传到Notion",
+        "similarity_score": 0.8999999999999999
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "event": "started",
+        "timestamp": "2026-03-07T00:58:49.369655",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": true,
+        "file_scope": [
+          "上传到Notion",
+          "帮我搜索今天的新闻总结"
+        ],
+        "requires_tools": [
+          "filesystem",
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.19999999999999998,
+        "priority": "P2",
+        "tags": [
+          "research",
+          "notion",
+          "news_summary"
+        ],
+        "created_at": "2026-03-07T00:58:49.368823",
+        "raw_message": "帮我搜索今天的新闻总结，上传到Notion",
+        "outcome": "success",
+        "completed_at": "2026-03-07T00:58:52.709679",
+        "similarity_score": 0.8999999999999999
+      },
+      {
+        "task_id": "t_20260307_ff94",
+        "event": "started",
+        "timestamp": "2026-03-07T01:06:39.381288",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": true,
+        "file_scope": [
+          "帮我搜索新闻上传到Notion"
+        ],
+        "requires_tools": [
+          "web_fetch",
+          "filesystem"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "research",
+          "news_summary",
+          "notion"
+        ],
+        "created_at": "2026-03-07T01:06:39.380560",
+        "raw_message": "帮我搜索新闻上传到Notion",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:06:47.296887",
+        "similarity_score": 0.8999999999999999
+      },
+      {
+        "task_id": "t_20260307_f210",
+        "event": "started",
+        "timestamp": "2026-03-07T01:13:16.520932",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "news_summary",
+          "finance",
+          "research"
+        ],
+        "created_at": "2026-03-07T01:13:16.520467",
+        "raw_message": "帮我搜索今天的经济新闻",
+        "similarity_score": 0.8999999999999999
+      },
+      {
+        "task_id": "t_20260307_1a68",
+        "event": "started",
+        "timestamp": "2026-03-07T01:13:36.371775",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "research",
+          "finance",
+          "news_summary"
+        ],
+        "created_at": "2026-03-07T01:13:36.371209",
+        "raw_message": "帮我搜索今天的经济新闻",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:13:36.375000",
+        "similarity_score": 0.8999999999999999
+      },
+      {
+        "task_id": "t_20260307_7b28",
+        "event": "started",
+        "timestamp": "2026-03-07T01:13:42.782476",
+        "parent_task_id": null,
+        "task_type": "research",
+        "scenario": "news_summary",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "web_fetch"
+        ],
+        "candidate_subtasks": [
+          "fetch_information",
+          "analyze_data",
+          "summarize_findings"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "finance",
+          "research",
+          "news_summary"
+        ],
+        "created_at": "2026-03-07T01:13:42.781464",
+        "raw_message": "帮我搜索今天的经济新闻",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:13:42.789399",
+        "similarity_score": 0.8999999999999999
+      }
+    ],
+    "success_patterns": [
+      {
+        "task_id": "t_20260307_f8cc",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:21:01.223903",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_db6b",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:30:36.899149",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_2337",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:38:12.698603",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T00:58:49.369655",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_ff94",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:06:39.381288",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_1a68",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:13:36.371775",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_7b28",
+        "task_type": "research",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:13:42.782476",
+        "factors": [
+          "Type: research",
+          "Risk: low"
+        ]
+      }
+    ],
+    "failure_patterns": [
+      {
+        "task_id": "t_20260307_1f3e",
+        "task_type": "research",
+        "outcome": null,
+        "timestamp": "2026-03-07T02:23:04.366567",
+        "reasons": [
+          "Unknown"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a508",
+        "task_type": "research",
+        "outcome": null,
+        "timestamp": "2026-03-07T00:58:21.290664",
+        "reasons": [
+          "Unknown"
+        ]
+      },
+      {
+        "task_id": "t_20260307_f210",
+        "task_type": "research",
+        "outcome": null,
+        "timestamp": "2026-03-07T01:13:16.520932",
+        "reasons": [
+          "Unknown"
+        ]
+      }
+    ],
+    "learned_lessons": [
+      "Historical success rate: 70% (7/10)",
+      "Common issues to avoid:",
+      "  • unknown... (3x)"
+    ],
+    "skill_recommendations": [],
+    "confidence": 1.0
+  },
+  "context_summary": "📊 经验:\n   • Historical success rate: 70% (7/10)\n   • Common issues to avoid:\n   •   • unknown... (3x)\n\n⚠️ 注意:\n   • 历史有 3 次失败记录",
+  "ready_to_execute": true
+}

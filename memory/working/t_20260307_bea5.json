@@ -1,0 +1,328 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T02:23:04.367391",
+  "task": {
+    "task_id": "t_20260307_bea5",
+    "parent_task_id": null,
+    "task_type": "automation",
+    "scenario": "automation_general",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "conversation"
+    ],
+    "candidate_subtasks": [
+      "design_workflow",
+      "implement_script",
+      "setup_schedule"
+    ],
+    "uncertainty_level": 0.6,
+    "priority": "P2",
+    "tags": [
+      "automation",
+      "automation_general"
+    ],
+    "created_at": "2026-03-07T02:23:04.367012",
+    "raw_message": "设置每天早上8点的提醒"
+  },
+  "rules": {
+    "hard_rules": [
+      "no_exfiltration",
+      "ask_before_external_actions",
+      "log_all_automated_actions",
+      "backup_before_automation",
+      "private_data_stays_private",
+      "include_rollback_capability"
+    ],
+    "task_rules": [
+      "keep_logs_for_review",
+      "basic_validation",
+      "notify_on_failure",
+      "verify_cron_syntax",
+      "test_in_sandbox_first"
+    ],
+    "guidelines": [
+      "Set up failure alerts",
+      "Schedule during low-traffic periods",
+      "Monitor execution logs",
+      "Proceed with standard approach"
+    ],
+    "sources": [
+      "task_type:automation",
+      "risk_level:low"
+    ]
+  },
+  "rule_description": "🔴 硬规则:\n   • no_exfiltration\n   • ask_before_external_actions\n   • log_all_automated_actions\n   • backup_before_automation\n   • private_data_stays_private\n   • include_rollback_capability\n\n🟡 任务规则:\n   • keep_logs_for_review\n   • basic_validation\n   • notify_on_failure\n   • verify_cron_syntax\n   • test_in_sandbox_first\n\n🟢 指引:\n   • Set up failure alerts\n   • Schedule during low-traffic periods\n   • Monitor execution logs\n   • Proceed with standard approach",
+  "experience": {
+    "similar_tasks": [
+      {
+        "task_id": "t_20260307_86bb",
+        "event": "started",
+        "timestamp": "2026-03-07T01:30:36.902204",
+        "parent_task_id": null,
+        "task_type": "automation",
+        "scenario": "automation_general",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "conversation"
+        ],
+        "candidate_subtasks": [
+          "design_workflow",
+          "implement_script",
+          "setup_schedule"
+        ],
+        "uncertainty_level": 0.6,
+        "priority": "P2",
+        "tags": [
+          "automation",
+          "automation_general"
+        ],
+        "created_at": "2026-03-07T01:30:36.901463",
+        "raw_message": "设置每天早上8点的提醒",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:30:36.904192",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_b399",
+        "event": "started",
+        "timestamp": "2026-03-07T01:36:50.312048",
+        "parent_task_id": null,
+        "task_type": "automation",
+        "scenario": "automation_general",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "conversation"
+        ],
+        "candidate_subtasks": [
+          "design_workflow",
+          "implement_script",
+          "setup_schedule"
+        ],
+        "uncertainty_level": 0.6,
+        "priority": "P2",
+        "tags": [
+          "automation_general",
+          "automation"
+        ],
+        "created_at": "2026-03-07T01:36:50.308449",
+        "raw_message": "设置每天早上8点的提醒",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:36:50.366275",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_fcde",
+        "event": "started",
+        "timestamp": "2026-03-07T01:38:12.705996",
+        "parent_task_id": null,
+        "task_type": "automation",
+        "scenario": "automation_general",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "conversation"
+        ],
+        "candidate_subtasks": [
+          "design_workflow",
+          "implement_script",
+          "setup_schedule"
+        ],
+        "uncertainty_level": 0.6,
+        "priority": "P2",
+        "tags": [
+          "automation",
+          "automation_general"
+        ],
+        "created_at": "2026-03-07T01:38:12.705068",
+        "raw_message": "设置每天早上8点提醒",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:38:12.709000",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_785c",
+        "event": "started",
+        "timestamp": "2026-03-07T01:40:31.631517",
+        "parent_task_id": null,
+        "task_type": "automation",
+        "scenario": "automation_general",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": false,
+        "file_scope": null,
+        "requires_tools": [
+          "conversation"
+        ],
+        "candidate_subtasks": [
+          "design_workflow",
+          "implement_script",
+          "setup_schedule"
+        ],
+        "uncertainty_level": 0.6,
+        "priority": "P2",
+        "tags": [
+          "automation",
+          "automation_general"
+        ],
+        "created_at": "2026-03-07T01:40:31.629029",
+        "raw_message": "automation_general",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:40:31.631667",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_86bb",
+        "task_type": "automation",
+        "scenario": "unknown",
+        "outcome": "success",
+        "risk_level": "low",
+        "tags": [],
+        "timestamp": "2026-03-07T01:30:36.904192",
+        "error": null,
+        "feedback": null,
+        "completed_at": "2026-03-07T01:30:36.904192",
+        "similarity_score": 0.4
+      },
+      {
+        "task_id": "t_20260307_b399",
+        "task_type": "automation",
+        "scenario": "unknown",
+        "outcome": "success",
+        "risk_level": "low",
+        "tags": [],
+        "timestamp": "2026-03-07T01:36:50.366275",
+        "error": null,
+        "feedback": null,
+        "completed_at": "2026-03-07T01:36:50.366275",
+        "similarity_score": 0.4
+      },
+      {
+        "task_id": "t_20260307_fcde",
+        "task_type": "automation",
+        "scenario": "unknown",
+        "outcome": "success",
+        "risk_level": "low",
+        "tags": [],
+        "timestamp": "2026-03-07T01:38:12.709000",
+        "error": null,
+        "feedback": null,
+        "completed_at": "2026-03-07T01:38:12.709000",
+        "similarity_score": 0.4
+      },
+      {
+        "task_id": "t_20260307_785c",
+        "task_type": "automation",
+        "scenario": "unknown",
+        "outcome": "success",
+        "risk_level": "low",
+        "tags": [],
+        "timestamp": "2026-03-07T01:40:31.631667",
+        "error": null,
+        "feedback": null,
+        "completed_at": "2026-03-07T01:40:31.631667",
+        "similarity_score": 0.4
+      }
+    ],
+    "success_patterns": [
+      {
+        "task_id": "t_20260307_86bb",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:30:36.902204",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_b399",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:36:50.312048",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_fcde",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:38:12.705996",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_785c",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:40:31.631517",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_86bb",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:30:36.904192",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_b399",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:36:50.366275",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_fcde",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:38:12.709000",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_785c",
+        "task_type": "automation",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:40:31.631667",
+        "factors": [
+          "Type: automation",
+          "Risk: low"
+        ]
+      }
+    ],
+    "failure_patterns": [],
+    "learned_lessons": [
+      "Historical success rate: 100% (8/8)"
+    ],
+    "skill_recommendations": [],
+    "confidence": 1.0
+  },
+  "context_summary": "📊 经验:\n   • Historical success rate: 100% (8/8)",
+  "ready_to_execute": true
+}

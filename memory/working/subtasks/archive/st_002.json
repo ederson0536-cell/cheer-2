@@ -1,0 +1,63 @@
+{
+  "hook": "before_subtask",
+  "timestamp": "2026-03-07T01:22:39.340206",
+  "parent_task_id": "t_20260307_df07",
+  "subtask": {
+    "subtask_id": "st_002",
+    "parent_task_id": "t_20260307_df07",
+    "subtask_type": "write_output",
+    "goal": "上传到Notion"
+  },
+  "routing": {
+    "skill_id": "web_fetch_skill",
+    "skill_name": "Web Fetch",
+    "routing_score": 0.844,
+    "alternatives": [
+      {
+        "skill_id": "browser_skill",
+        "score": 0.698
+      }
+    ],
+    "reason": "选中原因: 高成功率, 高可信度, 低返工率",
+    "ready_to_execute": true,
+    "hard_constraint_pass": true
+  },
+  "rules": {
+    "hard_rules": [
+      "verify_path_before_write",
+      "backup_before_modify"
+    ],
+    "local_rules": [
+      "verify_format",
+      "check_permissions"
+    ],
+    "guidelines": []
+  },
+  "local_experience": {
+    "similar_subtasks": [],
+    "total_found": 0
+  },
+  "checklist": [
+    {
+      "item": "Execute subtask: write_output",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Using skill: Web Fetch",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify output format",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify done_criteria met",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

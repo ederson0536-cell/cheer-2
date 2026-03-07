@@ -1,0 +1,65 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T02:01:48.400198",
+  "task": {
+    "task_id": "t_20260307_d190",
+    "parent_task_id": null,
+    "task_type": "conversation",
+    "scenario": "conversation_general",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "conversation"
+    ],
+    "candidate_subtasks": [
+      "execute_primary_action"
+    ],
+    "uncertainty_level": 0.6,
+    "priority": "P2",
+    "tags": [
+      "conversation_general",
+      "conversation"
+    ],
+    "created_at": "2026-03-07T02:01:48.399878",
+    "raw_message": "writing_general"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_061f",
+        "task_type": "conversation",
+        "outcome": "success",
+        "tags": [
+          "conversation",
+          "conversation_general"
+        ]
+      },
+      {
+        "task_id": "t_20260307_061f",
+        "task_type": "conversation",
+        "outcome": "success",
+        "tags": []
+      }
+    ],
+    "total_found": 2
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

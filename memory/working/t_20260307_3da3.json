@@ -1,0 +1,117 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T01:26:58.279093",
+  "task": {
+    "task_id": "t_20260307_3da3",
+    "parent_task_id": null,
+    "task_type": "research",
+    "scenario": "news_summary",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": true,
+    "file_scope": [
+      "帮我搜索今天的财经新闻并上传到Notion"
+    ],
+    "requires_tools": [
+      "filesystem",
+      "web_fetch"
+    ],
+    "candidate_subtasks": [
+      "fetch_information",
+      "analyze_data",
+      "summarize_findings"
+    ],
+    "uncertainty_level": 0.19999999999999998,
+    "priority": "P2",
+    "tags": [
+      "finance",
+      "news_summary",
+      "notion",
+      "research"
+    ],
+    "created_at": "2026-03-07T01:26:58.278852",
+    "raw_message": "帮我搜索今天的财经新闻并上传到Notion"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [
+      "cite_sources",
+      "verify_information_from_multiple_sources"
+    ],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_a508",
+        "task_type": "research",
+        "outcome": null,
+        "tags": [
+          "news_summary",
+          "research",
+          "notion"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": [
+          "research",
+          "notion",
+          "news_summary"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": []
+      },
+      {
+        "task_id": "t_20260307_ff94",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": [
+          "research",
+          "news_summary",
+          "notion"
+        ]
+      },
+      {
+        "task_id": "t_20260307_ff94",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": []
+      }
+    ],
+    "total_found": 18
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify file paths are correct",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Backup original files if modifying",
+      "done": false,
+      "required": false
+    },
+    {
+      "item": "Verify information accuracy",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

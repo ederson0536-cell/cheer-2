@@ -1,0 +1,74 @@
+{
+  "hook": "before_subtask",
+  "timestamp": "2026-03-07T01:38:12.713452",
+  "parent_task_id": "t_20260307_daed",
+  "subtask": {
+    "subtask_id": "st_001",
+    "parent_task_id": "t_20260307_daed",
+    "subtask_type": "fetch",
+    "goal": "帮我写个Python脚本"
+  },
+  "routing": {
+    "skill_id": "coding_editor",
+    "skill_name": "Code Editor",
+    "routing_score": 0.805,
+    "alternatives": [],
+    "reason": "选中原因: 高可信度, 场景匹配",
+    "ready_to_execute": true,
+    "hard_constraint_pass": true
+  },
+  "rules": {
+    "hard_rules": [
+      "verify_path_before_write",
+      "backup_before_modify"
+    ],
+    "local_rules": [
+      "verify_source_reliability",
+      "cache_results"
+    ],
+    "guidelines": []
+  },
+  "local_experience": {
+    "similar_subtasks": [
+      {
+        "subtask_id": "st_001",
+        "outcome": "success",
+        "error": null
+      },
+      {
+        "subtask_id": "st_001",
+        "outcome": "success",
+        "error": null
+      },
+      {
+        "subtask_id": "st_001",
+        "outcome": "success",
+        "error": null
+      }
+    ],
+    "total_found": 19
+  },
+  "checklist": [
+    {
+      "item": "Execute subtask: fetch",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Using skill: Code Editor",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify data source",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify done_criteria met",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

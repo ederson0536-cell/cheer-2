@@ -26,6 +26,16 @@
       "enabled": false,
       "api_key_env": "X_BEARER_TOKEN",
       "poll_interval_minutes": 5
+    },
+    "rss": {
+      "enabled": true,
+      "feeds": [
+        "https://hnrss.org/frontpage",
+        "https://techcrunch.com/feed/",
+        "https://www.theverge.com/rss/index.xml",
+        "https://github.com/trending.rss"
+      ],
+      "poll_interval_minutes": 30
     }
   },
   "significance_thresholds": {

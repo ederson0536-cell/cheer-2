@@ -1,0 +1,99 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T01:40:31.629453",
+  "task": {
+    "task_id": "t_20260307_785c",
+    "parent_task_id": null,
+    "task_type": "automation",
+    "scenario": "automation_general",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "conversation"
+    ],
+    "candidate_subtasks": [
+      "design_workflow",
+      "implement_script",
+      "setup_schedule"
+    ],
+    "uncertainty_level": 0.6,
+    "priority": "P2",
+    "tags": [
+      "automation",
+      "automation_general"
+    ],
+    "created_at": "2026-03-07T01:40:31.629029",
+    "raw_message": "automation_general"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [
+      "log_all_automated_actions",
+      "include_rollback_capability"
+    ],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_86bb",
+        "task_type": "automation",
+        "outcome": "success",
+        "tags": [
+          "automation",
+          "automation_general"
+        ]
+      },
+      {
+        "task_id": "t_20260307_86bb",
+        "task_type": "automation",
+        "outcome": "success",
+        "tags": []
+      },
+      {
+        "task_id": "t_20260307_b399",
+        "task_type": "automation",
+        "outcome": "success",
+        "tags": [
+          "automation_general",
+          "automation"
+        ]
+      },
+      {
+        "task_id": "t_20260307_b399",
+        "task_type": "automation",
+        "outcome": "success",
+        "tags": []
+      },
+      {
+        "task_id": "t_20260307_fcde",
+        "task_type": "automation",
+        "outcome": "success",
+        "tags": [
+          "automation",
+          "automation_general"
+        ]
+      }
+    ],
+    "total_found": 6
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Test automation script manually first",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

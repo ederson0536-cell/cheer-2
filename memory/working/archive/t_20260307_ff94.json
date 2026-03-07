@@ -1,0 +1,100 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T01:06:39.380777",
+  "task": {
+    "task_id": "t_20260307_ff94",
+    "parent_task_id": null,
+    "task_type": "research",
+    "scenario": "news_summary",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": true,
+    "file_scope": [
+      "帮我搜索新闻上传到Notion"
+    ],
+    "requires_tools": [
+      "web_fetch",
+      "filesystem"
+    ],
+    "candidate_subtasks": [
+      "fetch_information",
+      "analyze_data",
+      "summarize_findings"
+    ],
+    "uncertainty_level": 0.5,
+    "priority": "P2",
+    "tags": [
+      "research",
+      "news_summary",
+      "notion"
+    ],
+    "created_at": "2026-03-07T01:06:39.380560",
+    "raw_message": "帮我搜索新闻上传到Notion"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [
+      "cite_sources",
+      "verify_information_from_multiple_sources"
+    ],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_a508",
+        "task_type": "research",
+        "outcome": null,
+        "tags": [
+          "news_summary",
+          "research",
+          "notion"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": [
+          "research",
+          "notion",
+          "news_summary"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": []
+      }
+    ],
+    "total_found": 3
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify file paths are correct",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Backup original files if modifying",
+      "done": false,
+      "required": false
+    },
+    {
+      "item": "Verify information accuracy",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

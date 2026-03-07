@@ -1,0 +1,82 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T01:38:12.711028",
+  "task": {
+    "task_id": "t_20260307_daed",
+    "parent_task_id": null,
+    "task_type": "coding",
+    "scenario": "code_development",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": true,
+    "file_scope": [
+      "帮我写个Python脚本"
+    ],
+    "requires_tools": [
+      "filesystem"
+    ],
+    "candidate_subtasks": [
+      "analyze_requirements",
+      "write_code",
+      "validate_output"
+    ],
+    "uncertainty_level": 0.5,
+    "priority": "P2",
+    "tags": [
+      "code_development",
+      "coding"
+    ],
+    "created_at": "2026-03-07T01:38:12.710814",
+    "raw_message": "帮我写个Python脚本"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [
+      "use_test_driven_development",
+      "preserve_working_code_before_changes"
+    ],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_d02f",
+        "task_type": "coding",
+        "outcome": "success",
+        "tags": [
+          "coding",
+          "code_development"
+        ]
+      },
+      {
+        "task_id": "t_20260307_d02f",
+        "task_type": "coding",
+        "outcome": "success",
+        "tags": []
+      }
+    ],
+    "total_found": 2
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify file paths are correct",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Backup original files if modifying",
+      "done": false,
+      "required": false
+    }
+  ],
+  "ready_to_execute": true
+}

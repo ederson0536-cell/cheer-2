@@ -1,0 +1,65 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T01:38:12.681611",
+  "task": {
+    "task_id": "t_20260307_4429",
+    "parent_task_id": null,
+    "task_type": "information",
+    "scenario": "information_general",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "conversation"
+    ],
+    "candidate_subtasks": [
+      "execute_primary_action"
+    ],
+    "uncertainty_level": 0.6,
+    "priority": "P2",
+    "tags": [
+      "information_general",
+      "information"
+    ],
+    "created_at": "2026-03-07T01:38:12.681118",
+    "raw_message": "今天天气怎么样"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_e21d",
+        "task_type": "information",
+        "outcome": "failed",
+        "tags": [
+          "information_general",
+          "information"
+        ]
+      },
+      {
+        "task_id": "t_20260307_e21d",
+        "task_type": "information",
+        "outcome": "failed",
+        "tags": []
+      }
+    ],
+    "total_found": 2
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

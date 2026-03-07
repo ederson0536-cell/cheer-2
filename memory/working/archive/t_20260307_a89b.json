@@ -1,0 +1,85 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T00:58:49.369057",
+  "task": {
+    "task_id": "t_20260307_a89b",
+    "parent_task_id": null,
+    "task_type": "research",
+    "scenario": "news_summary",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": true,
+    "file_scope": [
+      "上传到Notion",
+      "帮我搜索今天的新闻总结"
+    ],
+    "requires_tools": [
+      "filesystem",
+      "web_fetch"
+    ],
+    "candidate_subtasks": [
+      "fetch_information",
+      "analyze_data",
+      "summarize_findings"
+    ],
+    "uncertainty_level": 0.19999999999999998,
+    "priority": "P2",
+    "tags": [
+      "research",
+      "notion",
+      "news_summary"
+    ],
+    "created_at": "2026-03-07T00:58:49.368823",
+    "raw_message": "帮我搜索今天的新闻总结，上传到Notion"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [
+      "cite_sources",
+      "verify_information_from_multiple_sources"
+    ],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_a508",
+        "task_type": "research",
+        "outcome": null,
+        "tags": [
+          "news_summary",
+          "research",
+          "notion"
+        ]
+      }
+    ],
+    "total_found": 1
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Verify file paths are correct",
+      "done": false,
+      "required": true
+    },
+    {
+      "item": "Backup original files if modifying",
+      "done": false,
+      "required": false
+    },
+    {
+      "item": "Verify information accuracy",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}

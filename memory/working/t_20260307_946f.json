@@ -1,0 +1,206 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T02:23:04.369652",
+  "task": {
+    "task_id": "t_20260307_946f",
+    "parent_task_id": null,
+    "task_type": "coding",
+    "scenario": "code_development",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": true,
+    "file_scope": [
+      "帮我写个Python脚本"
+    ],
+    "requires_tools": [
+      "filesystem"
+    ],
+    "candidate_subtasks": [
+      "analyze_requirements",
+      "write_code",
+      "validate_output"
+    ],
+    "uncertainty_level": 0.5,
+    "priority": "P2",
+    "tags": [
+      "coding",
+      "code_development"
+    ],
+    "created_at": "2026-03-07T02:23:04.369272",
+    "raw_message": "帮我写个Python脚本"
+  },
+  "rules": {
+    "hard_rules": [
+      "ask_before_external_actions",
+      "test_before_commit",
+      "never_force_push_to_main",
+      "private_data_stays_private",
+      "no_exfiltration",
+      "preserve_working_code"
+    ],
+    "task_rules": [
+      "verify_syntax_after_change",
+      "add_comments_for_complex_logic",
+      "use_test_driven_development",
+      "basic_validation",
+      "preserve_original_before_modify"
+    ],
+    "guidelines": [
+      "Write clean, readable code",
+      "Proceed with standard approach",
+      "Add error handling",
+      "Consider edge cases"
+    ],
+    "sources": [
+      "task_type:coding",
+      "risk_level:low"
+    ]
+  },
+  "rule_description": "🔴 硬规则:\n   • ask_before_external_actions\n   • test_before_commit\n   • never_force_push_to_main\n   • private_data_stays_private\n   • no_exfiltration\n   • preserve_working_code\n\n🟡 任务规则:\n   • verify_syntax_after_change\n   • add_comments_for_complex_logic\n   • use_test_driven_development\n   • basic_validation\n   • preserve_original_before_modify\n\n🟢 指引:\n   • Write clean, readable code\n   • Proceed with standard approach\n   • Add error handling\n   • Consider edge cases",
+  "experience": {
+    "similar_tasks": [
+      {
+        "task_id": "t_20260307_d02f",
+        "event": "started",
+        "timestamp": "2026-03-07T01:30:36.906521",
+        "parent_task_id": null,
+        "task_type": "coding",
+        "scenario": "code_development",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": true,
+        "file_scope": [
+          "帮我写个Python脚本"
+        ],
+        "requires_tools": [
+          "filesystem"
+        ],
+        "candidate_subtasks": [
+          "analyze_requirements",
+          "write_code",
+          "validate_output"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "coding",
+          "code_development"
+        ],
+        "created_at": "2026-03-07T01:30:36.905200",
+        "raw_message": "帮我写个Python脚本",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:30:36.909160",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_daed",
+        "event": "started",
+        "timestamp": "2026-03-07T01:38:12.713243",
+        "parent_task_id": null,
+        "task_type": "coding",
+        "scenario": "code_development",
+        "complexity_level": "L0",
+        "risk_level": "low",
+        "file_write_flag": true,
+        "file_scope": [
+          "帮我写个Python脚本"
+        ],
+        "requires_tools": [
+          "filesystem"
+        ],
+        "candidate_subtasks": [
+          "analyze_requirements",
+          "write_code",
+          "validate_output"
+        ],
+        "uncertainty_level": 0.5,
+        "priority": "P2",
+        "tags": [
+          "code_development",
+          "coding"
+        ],
+        "created_at": "2026-03-07T01:38:12.710814",
+        "raw_message": "帮我写个Python脚本",
+        "outcome": "success",
+        "completed_at": "2026-03-07T01:38:12.716257",
+        "similarity_score": 1.0
+      },
+      {
+        "task_id": "t_20260307_d02f",
+        "task_type": "coding",
+        "scenario": "unknown",
+        "outcome": "success",
+        "risk_level": "low",
+        "tags": [],
+        "timestamp": "2026-03-07T01:30:36.909160",
+        "error": null,
+        "feedback": null,
+        "completed_at": "2026-03-07T01:30:36.909160",
+        "similarity_score": 0.4
+      },
+      {
+        "task_id": "t_20260307_daed",
+        "task_type": "coding",
+        "scenario": "unknown",
+        "outcome": "success",
+        "risk_level": "low",
+        "tags": [],
+        "timestamp": "2026-03-07T01:38:12.716257",
+        "error": null,
+        "feedback": null,
+        "completed_at": "2026-03-07T01:38:12.716257",
+        "similarity_score": 0.4
+      }
+    ],
+    "success_patterns": [
+      {
+        "task_id": "t_20260307_d02f",
+        "task_type": "coding",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:30:36.906521",
+        "factors": [
+          "Type: coding",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_daed",
+        "task_type": "coding",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:38:12.713243",
+        "factors": [
+          "Type: coding",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_d02f",
+        "task_type": "coding",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:30:36.909160",
+        "factors": [
+          "Type: coding",
+          "Risk: low"
+        ]
+      },
+      {
+        "task_id": "t_20260307_daed",
+        "task_type": "coding",
+        "outcome": "success",
+        "timestamp": "2026-03-07T01:38:12.716257",
+        "factors": [
+          "Type: coding",
+          "Risk: low"
+        ]
+      }
+    ],
+    "failure_patterns": [],
+    "learned_lessons": [
+      "Historical success rate: 100% (4/4)"
+    ],
+    "skill_recommendations": [],
+    "confidence": 1.0
+  },
+  "context_summary": "📊 经验:\n   • Historical success rate: 100% (4/4)",
+  "ready_to_execute": true
+}

@@ -1,0 +1,102 @@
+{
+  "hook": "before_task",
+  "timestamp": "2026-03-07T01:59:43.476058",
+  "task": {
+    "task_id": "t_20260307_799b",
+    "parent_task_id": null,
+    "task_type": "writing",
+    "scenario": "news_summary",
+    "complexity_level": "L0",
+    "risk_level": "low",
+    "file_write_flag": false,
+    "file_scope": null,
+    "requires_tools": [
+      "conversation"
+    ],
+    "candidate_subtasks": [
+      "gather_information",
+      "organize_content",
+      "write_output"
+    ],
+    "uncertainty_level": 0.6,
+    "priority": "P2",
+    "tags": [
+      "news_summary",
+      "writing"
+    ],
+    "created_at": "2026-03-07T01:59:43.475738",
+    "raw_message": "news_summary"
+  },
+  "guardrails": {
+    "hard_rules": [
+      "private_data_stays_private",
+      "no_exfiltration",
+      "ask_before_external_actions"
+    ],
+    "task_rules": [],
+    "guidelines": []
+  },
+  "memory_recall": {
+    "similar_past_tasks": [
+      {
+        "task_id": "t_20260307_a508",
+        "task_type": "research",
+        "outcome": null,
+        "tags": [
+          "news_summary",
+          "research",
+          "notion"
+        ]
+      },
+      {
+        "task_id": "t_20260307_a89b",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": [
+          "research",
+          "notion",
+          "news_summary"
+        ]
+      },
+      {
+        "task_id": "t_20260307_ff94",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": [
+          "research",
+          "news_summary",
+          "notion"
+        ]
+      },
+      {
+        "task_id": "t_20260307_f210",
+        "task_type": "research",
+        "outcome": null,
+        "tags": [
+          "news_summary",
+          "finance",
+          "research"
+        ]
+      },
+      {
+        "task_id": "t_20260307_1a68",
+        "task_type": "research",
+        "outcome": "success",
+        "tags": [
+          "research",
+          "finance",
+          "news_summary"
+        ]
+      }
+    ],
+    "total_found": 20
+  },
+  "checklist": [
+    {
+      "item": "Understand user intent clearly",
+      "done": false,
+      "required": true
+    }
+  ],
+  "ready_to_execute": true
+}
